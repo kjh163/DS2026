@@ -1,0 +1,40 @@
+# 编译产物与临时目录
+_local/
+build/
+Debug/
+Release/
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.log
+*.out
+*.tmp
+*.pch
+
+# 大规模基准、外排数据（仅本地保存，不提交）
+exp/exp4/data/benchmark/
+exp/exp4/data/external/
+
+# 程序生成的排序清单、临时分段与基准结果
+exp/exp4/output/
+
+# IDE / 系统文件
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+
+# 报告的可编辑源文件与数据说明
+report.docx
+exp/exp*/report.docx
+README_数据说明.txt
